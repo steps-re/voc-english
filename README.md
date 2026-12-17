@@ -9,7 +9,7 @@ Archief in The Hague (archive 1.04.02) and transcribed by
 CC0. Nobody had translated them. This is that translation, and the reader that serves it.
 
 **Corpus (CC0):** https://storage.googleapis.com/voc-english/voc-english-1.0.tar.gz
-**Reader:** https://history.stepsventures.com/voc/
+**Reader:** https://voc-english-akg7hqsy5q-uc.a.run.app/
 **Harvest:** `/oai?verb=Identify` (OAI-PMH 2.0, Dublin Core)
 
 ## What is in this repo
