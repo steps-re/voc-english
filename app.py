@@ -395,18 +395,18 @@ def download():
 This download is all <b>6,893 inventories and 4,786,035 pages</b> &mdash; the whole of the
 Company&rsquo;s surviving <i>Overgekomen brieven en papieren</i>, 1610 to 1796.</p>
 <h3 class=sec>The archive</h3>
-<p class=note><a href="https://storage.googleapis.com/voc-english/voc-english-1.0.tar.gz">
+<p class=note><a href="https://storage.googleapis.com/fsv-voc-english/voc-english-1.0.tar.gz">
 voc-english-1.0.tar.gz</a> &middot; 3.6 GB &middot;
-<a href="https://storage.googleapis.com/voc-english/voc-english-1.0.tar.gz.sha256">sha256</a></p>
+<a href="https://storage.googleapis.com/fsv-voc-english/voc-english-1.0.tar.gz.sha256">sha256</a></p>
 <p class=note>Inside: <code>english/</code> with page anchors, <code>dutch/</code> as GLOBALISE
 transcribed it, <code>MANIFEST.json</code>, <code>gaps.csv</code> listing every segment that
 failed to translate, and the provenance note.</p>
 <h3 class=sec>Individual files</h3>
 <p class=note>
-<a href="https://storage.googleapis.com/voc-english/MANIFEST.json">MANIFEST.json</a> &middot;
-<a href="https://storage.googleapis.com/voc-english/gaps.csv">gaps.csv</a> &middot;
-<a href="https://storage.googleapis.com/voc-english/PROVENANCE.md">PROVENANCE.md</a> &middot;
-<a href="https://storage.googleapis.com/voc-english/LICENSE">LICENSE</a></p>
+<a href="https://storage.googleapis.com/fsv-voc-english/MANIFEST.json">MANIFEST.json</a> &middot;
+<a href="https://storage.googleapis.com/fsv-voc-english/gaps.csv">gaps.csv</a> &middot;
+<a href="https://storage.googleapis.com/fsv-voc-english/PROVENANCE.md">PROVENANCE.md</a> &middot;
+<a href="https://storage.googleapis.com/fsv-voc-english/LICENSE">LICENSE</a></p>
 <h3 class=sec>For machines</h3>
 <p class=note>
 <b>OAI-PMH</b> &middot; <code>{u("/oai")}?verb=Identify</code> &mdash; harvest the whole
